@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080711">
+  <meta name="description" content="A special royal birthday surprise for Abhay.">
+  <title>Happy Birthday Abhay ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient-glow"></div>
+  <div class="particles" id="particles"></div>
+
+  <nav class="navbar">
+    <a href="#home" class="brand">A<span>.</span></a>
+    <div class="nav-right">
+      <span class="nav-label">A SPECIAL CELEBRATION</span>
+      <button class="music-btn" id="musicBtn" aria-label="Play birthday music">
+        ♫ <span id="musicLabel">Play Music</span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span></span> A DAY MADE FOR YOU <span></span>
+        </div>
+
+        <p class="hero-small">CELEBRATING THE AMAZING</p>
+
+        <h1>Happy Birthday<br>
+          <span class="gold-text">Abhay</span>
+          <span class="heart">♥</span>
+        </h1>
+
+        <p class="hero-description">
+          Some people make life more beautiful.
+          Today, we celebrate one of them.
+        </p>
+
+        <a href="#surprise" class="gold-button">
+          Discover Your Surprise <span>✦</span>
+        </a>
+
+        <div class="hero-cake">🎂</div>
+        <div class="hero-bottom">SCROLL DOWN TO EXPLORE <span>↓</span></div>
+      </div>
+
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+    </section>
+
+    <!-- GIFT SURPRISE -->
+    <section class="surprise section" id="surprise">
+      <div class="section-tag">01 — A SPECIAL SURPRISE</div>
+      <h2>A Little Something<br><span class="gold-text">For You</span></h2>
+
+      <p class="section-description">
+        A small gift, carrying lots of respect and good wishes.
+      </p>
+
+      <button class="gift-area" id="giftBtn" aria-label="Open birthday gift">
+        <span class="gift-glow"></span>
+        <span class="gift-emoji" id="giftEmoji">🎁</span>
+        <span class="gift-hint">TAP TO OPEN</span>
+      </button>
+
+      <button class="gold-button" id="openGift">
+        Open Your Gift ✨
+      </button>
+
+      <div class="birthday-message" id="birthdayMessage">
+        <div class="message-icon">✦</div>
+        <p class="message-label">A MESSAGE FROM THE HEART</p>
+        <h3>Dear Abhay Bhaiya,</h3>
+
+        <p class="message-text">
+          Aap mere liye bahut special hain.
+          Aapka pyaar, aapka support aur aapki guidance
+          hamesha mere liye respect aur inspiration ka
+          reason rahe hain.
+
+          Meri dua hai ki aapki zindagi khushiyon,
+          achhi sehat, sukoon aur kamyabi se bhari rahe.
+          Aap jo bhi sapne dekhein, woh poore hon.
+
+          Hamesha muskurate rahiye aur zindagi mein
+          aage badhte rahiye.
+        </p>
+
+        <h4>Wishing You A Wonderful Birthday! ❤️</h4>
+        <span class="message-sign">With Respect & Best Wishes</span>
+      </div>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="memories section" id="memories">
+      <div class="section-tag">02 — PRECIOUS MOMENTS</div>
+      <h2>Beautiful <span class="gold-text">Memories</span></h2>
+      <p class="section-description">
+        Every picture tells a story worth remembering.
+      </p>
+
+      <div class="gallery">
+        <figure class="photo-card">
+          <img src="assets/bhaiya1.jpg" alt="Abhay memory one">
+          <figcaption>Beautiful Moments <span>01</span></figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/bhaiya2.jpg" alt="Abhay memory two">
+          <figcaption>Special Memories <span>02</span></figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/bhaiya3.jpg" alt="Abhay memory three">
+          <figcaption>Forever Remembered <span>03</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WISHES -->
+    <section class="wishes section">
+      <div class="section-tag">03 — MY BEST WISHES</div>
+      <div class="wish-card">
+        <div class="wish-stars">✦　✧　✦</div>
+        <h2>May Your Life Be<br><span class="gold-text">Extraordinary</span></h2>
+        <p>
+          May every new day bring new opportunities,
+          every challenge make you stronger, and every
+          moment give you a reason to smile.
+        </p>
+        <div class="wish-divider"></div>
+        <h3>Stay Blessed. Stay Happy. Stay Amazing.</h3>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="final-section">
+      <div class="final-heart">♥</div>
+      <p class="section-tag">A DAY TO REMEMBER</p>
+      <h2>Once Again,<br><span class="gold-text">Happy Birthday</span></h2>
+      <h1>ABHAY</h1>
+      <p>With lots of respect, happiness and warm wishes.</p>
+      <div class="final-decoration">✦ ✧ ✦</div>
+      <footer>MADE WITH ❤️ FOR ABHAY</footer>
+    </section>
+  </main>
+
+  <audio id="birthdayMusic" loop>
+    <source src="assets/birthday-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
